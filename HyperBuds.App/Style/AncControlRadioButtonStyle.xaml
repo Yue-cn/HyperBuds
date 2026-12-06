@@ -1,0 +1,34 @@
+﻿<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:ui="http://schemas.inkore.net/lib/ui/wpf/modern">
+    <Style x:Key="AncControlRadioButtonStyle" TargetType="RadioButton">
+        <Setter Property="OverridesDefaultStyle" Value="True" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="RadioButton">
+                    <StackPanel HorizontalAlignment="Center">
+                        <Button
+                            x:Name="actionButton"
+                            Width="56"
+                            Height="56"
+                            ui:ControlHelper.CornerRadius="28">
+                            <ContentPresenter Focusable="False" TextElement.Foreground="{TemplateBinding Foreground}" />
+                        </Button>
+                        <TextBlock
+                            x:Name="textPlacement"
+                            HorizontalAlignment="Center"
+                            Text="{Binding (AutomationProperties.Name), RelativeSource={RelativeSource Mode=TemplatedParent}, Mode=OneWay}" />
+                    </StackPanel>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsChecked" Value="True">
+                            <Setter TargetName="textPlacement" Property="Foreground" Value="{DynamicResource SystemControlForegroundBaseHighBrush}" />
+                            <Setter Property="Foreground" Value="{DynamicResource TextOnAccentFillColorDefaultBrush}" />
+                            <Setter TargetName="actionButton" Property="Style" Value="{StaticResource AccentButtonStyle}" />
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+</ResourceDictionary>

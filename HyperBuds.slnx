@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="HyperBuds.App/HyperBuds.App.csproj" Id="5d4d27e5-e81d-45a6-9776-44b215e71b88" />
+
+  <Project Path="HyperBuds.Core/HyperBuds.Core.csproj" Id="ca87e2a5-779e-4c81-86c9-08ebcbb5e996" />
+
+</Solution>

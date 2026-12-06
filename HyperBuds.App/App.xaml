@@ -1,0 +1,29 @@
+﻿<Application
+    x:Class="HyperBuds.App.App"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="clr-namespace:HyperBuds.App"
+    xmlns:ui="http://schemas.inkore.net/lib/ui/wpf/modern"
+    xmlns:view="clr-namespace:HyperBuds.App.View"
+    StartupUri="MainWindow.xaml">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ui:XamlControlsResources />
+                <ui:ThemeResources />
+
+                <ResourceDictionary Source="/iNKORE.UI.WPF.Modern;component/Themes/DesignTime/SystemColors.xaml" />
+                <ResourceDictionary Source="/iNKORE.UI.WPF.Modern;component/Themes/Schemes/Light.xaml" />
+                <ResourceDictionary Source="/iNKORE.UI.WPF.Modern;component/Themes/ControlsResources.xaml" />
+
+                <ResourceDictionary Source="/Style/AncControlRadioButtonStyle.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+
+            <!-- EarControl 的 RadioButton 用它把 AncMode 枚举与 IsChecked 互转 -->
+            <view:AncModeToBoolConverter x:Key="AncModeToBoolConverter" />
+
+            <!-- EarControl 用它按 IsRedmi 控制品牌图标显隐 -->
+            <BooleanToVisibilityConverter x:Key="BooleanToVisibilityConverter" />
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

@@ -1,0 +1,38 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.18362.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <SupportedOSPlatformVersion>10.0.18362.0</SupportedOSPlatformVersion>
+    <ApplicationIcon>Assets\output.ico</ApplicationIcon>
+    <ApplicationManifest>App.manifest</ApplicationManifest>
+	  <AssemblyTitle>Hyper Buds</AssemblyTitle>
+	  <AssemblyVersion>1.0.0.0</AssemblyVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Assets\redmi-2024-1.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\output.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Hardcodet.NotifyIcon.Wpf" Version="2.0.1" />
+    <PackageReference Include="iNKORE.UI.WPF.Modern.Controls" Version="10.0.82" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\HyperBuds.Core\HyperBuds.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\redmi-2024-1.png" />
+  </ItemGroup>
+
+</Project>
+
